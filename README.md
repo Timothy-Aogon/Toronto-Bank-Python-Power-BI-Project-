@@ -29,7 +29,7 @@ Cleaning addressed several real-world data quality issues:
 - **Inconsistent formatting**: currency columns (`AnnualIncome`, `LoanAmount`) mixed
   `$`/comma-formatted text with plain numbers; text fields had inconsistent casing
   (`Employed` vs. `employed` vs. `EMPLOYED`)
-- **Hidden missing values**: several columns recorded "no data" inconsistently — as a
+- **Hidden missing values**: several columns recorded "no data" inconsistently as a
   true blank, or as literal text like `"unknown"`, `"-"`. Standardizing these more than
   doubled the visible missing-value count in some columns (e.g. `AnnualIncome`: 15 → 25),
   since pandas doesn't recognize arbitrary text as missing by default.
