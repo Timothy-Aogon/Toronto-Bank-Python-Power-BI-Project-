@@ -40,7 +40,7 @@ Cleaning addressed several real-world data quality issues:
   data-entry errors outside any realistic range. These were treated as missing rather
   than capped or guessed at, since there was no reliable way to infer the true value.
 - **Hidden duplicates**: 12 applications were exact duplicates of other applications,
-  but each had a unique `ApplicantID` — meaning a naive duplicate check (comparing all
+  but each had a unique `ApplicantID`, meaning a naive duplicate check (comparing all
   columns, ID included) would have missed them entirely. Removing IDs from the
   comparison surfaced them; 512 rows → 500 after deduplication.
 - **Mixed date formats**: `ApplicationDate` mixed three different formats
@@ -67,7 +67,7 @@ once an applicant's credit is already strong. The high-income bracket ($80k+) ha
 few applicants per credit tier (11-15) to draw reliable conclusions about high earners
 specifically. This limitation is worth flagging rather than over-interpreting.
 
-### 3. Prior default history matters most in the middle — and appears to reverse at the top
+### 3. Prior default history matters most in the middle and appears to reverse at the top
 Applicants with a prior default in the 600-700 credit tier are approved noticeably less
 often (47.8%) than those without one (62.0%), which is the expected pattern. But in the 700+
 tier, the relationship flips: applicants *with* a prior default were approved more often
@@ -76,14 +76,14 @@ be implicitly "forgiving" past defaults for applicants who have since rebuilt st
 credit. This is an interesting finding worth validating with more data, given the smaller
 sample size (n=28) in that segment.
 
-### 4. Loan purpose affects approval — and not just in the direction you'd expect
+### 4. Loan purpose affects approval and not just in the direction you'd expect
 Wedding loans are denied at the highest rate of any category (31.6%), a real outlier
 compared to every other purpose, which cluster around 19-21% denial. Medical loans, by
 contrast, have the highest approval rate (70.8%) and by far the lowest pending rate
 (7.6%), suggesting these applications may be processed with more urgency or treated as
 lower-risk, essential borrowing. Because loan purpose isn't a direct measure of
 repayment risk the way credit score is, this pattern is worth a closer look from the
-bank's risk team — is it backed by real repayment data, or is it more of an assumption
+bank's risk team. Is it backed by real repayment data, or is it more of an assumption
 built into the process?
 
 ---
@@ -93,7 +93,7 @@ built into the process?
 - **Investigate the credit-score-default interaction further.** Since prior default
   appears to be forgiven at high credit tiers but heavily penalized at mid tiers, the
   bank should confirm whether this is an intentional part of its underwriting policy or
-  an unintended side effect — and gather more data on the 700+/prior-default segment
+  an unintended side effect  and gather more data on the 700+/prior-default segment
   (currently only 28 applicants) before treating it as a confirmed pattern.
 
 - **Review why wedding loans are denied at a higher rate than other discretionary
