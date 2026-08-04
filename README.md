@@ -1,9 +1,9 @@
-# Toronto Bank — Loan Approval Analysis
+# Toronto Bank - Loan Approval Analysis
 
 ## Business Question
 
 A Toronto bank wanted to understand what's driving loan approval decisions across its
-applicant pool — partly to make sure the process is fair and consistent, and partly to
+applicant pool, partly to make sure the process is fair and consistent, and partly to
 see if the bank is being too conservative (rejecting people who'd likely repay) or too
 loose (approving risky applicants) in specific segments.
 
@@ -55,25 +55,25 @@ Cleaning addressed several real-world data quality issues:
 Denial rate nearly **doubles** for applicants with credit scores below 600 (29.6%)
 compared to those above 700 (16.4%), while approval rises steadily from 51.9% to 66.2%
 across the same range. This is the single clearest, most consistent driver of approval
-outcomes in the dataset — a real gradient across all three credit tiers, not just a
+outcomes in the dataset, a consistent rise throughout all three credit tiers, not just a
 weak correlation, even though a majority of applicants are approved in every tier.
 
 ### 2. Income adds a smaller, less consistent effect
 Within the mid credit tier (600-700), applicants earning $50k-80k had a notably higher
-approval rate (71.4%, n=84) than those earning under $50k (53.6%, n=97) — suggesting
+approval rate (71.4%, n=84) than those earning under $50k (53.6%, n=97). This suggests that
 income does provide some lift beyond credit score alone. However, this gap narrows
 substantially in the top credit tier (700+), where income appears to matter much less
 once an applicant's credit is already strong. The high-income bracket ($80k+) had too
 few applicants per credit tier (11-15) to draw reliable conclusions about high earners
-specifically — a limitation worth flagging rather than over-interpreting.
+specifically. This limitation is worth flagging rather than over-interpreting.
 
 ### 3. Prior default history matters most in the middle — and appears to reverse at the top
 Applicants with a prior default in the 600-700 credit tier are approved noticeably less
-often (47.8%) than those without one (62.0%) — the expected pattern. But in the 700+
+often (47.8%) than those without one (62.0%), which is the expected pattern. But in the 700+
 tier, the relationship flips: applicants *with* a prior default were approved more often
 (78.6%) than those without (64.2%). This suggests the bank's current process may already
 be implicitly "forgiving" past defaults for applicants who have since rebuilt strong
-credit — an interesting finding worth validating with more data, given the smaller
+credit. This is an interesting finding worth validating with more data, given the smaller
 sample size (n=28) in that segment.
 
 ### 4. Loan purpose affects approval — and not just in the direction you'd expect
@@ -99,10 +99,10 @@ built into the process?
 - **Review why wedding loans are denied at a higher rate than other discretionary
   purposes.** If this isn't backed by actual repayment/default data specific to loan
   purpose, it may reflect an assumption baked into the process rather than a
-  risk-justified policy — worth a fairness review.
+  risk-justified policy, thus worth a fairness review.
 
 - **Consider whether income should carry more weight in the mid credit tier**, where it
-  shows a real, defensible effect on approval — while avoiding overcorrecting based on
+  shows a real, defensible effect on approval, while avoiding overcorrecting based on
   the high-income segment, where the sample size is currently too small to act on with
   confidence.
 
