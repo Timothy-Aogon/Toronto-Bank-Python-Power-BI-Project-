@@ -1,0 +1,501 @@
+ApplicantID,Age,AnnualIncome,CreditScore,EmploymentStatus,YearsEmployed,MaritalStatus,Province,LoanAmount,LoanPurpose,ExistingDebt,PreviousDefault,ApplicationDate,ApprovalStatus,CreditTier,IncomeTier
+APP-20017,62.0,85973.82,710.0,retired,4.5,married,ontario,47148.65,debt consolidation,9217.23,no,2025-01-15,approved,700+,80k+
+APP-20081,51.0,37112.59,655.0,employed,23.3,single,ontario,36214.12,auto loan,31800.14,no,2025-07-24,approved,600-700,Below 50k
+APP-20186,57.0,86031.18,583.0,self-employed,18.3,widowed,ontario,1569.88,debt consolidation,8491.68,no,2025-03-18,denied,Below 600,80k+
+APP-20328,58.0,39683.72,567.0,unemployed,4.1,divorced,ontario,32134.28,vacation,39530.36,no,2025-01-17,denied,Below 600,Below 50k
+APP-20492,34.0,45751.43,611.0,employed,19.4,divorced,ontario,47468.56,auto loan,33381.59,yes,2025-02-07,denied,600-700,Below 50k
+APP-30884,32.0,63610.73,653.0,employed,14.4,married,ontario,35165.33,medical,28017.26,no,2025-09-20,approved,600-700,50k-80k
+APP-20127,62.0,51816.54,755.0,unemployed,0.0,widowed,ontario,31479.26,debt consolidation,2376.78,no,2025-01-04,pending,700+,50k-80k
+APP-20165,73.0,29850.91,702.0,unemployed,0.0,married,ontario,31453.21,debt consolidation,28701.95,no,2025-09-18,pending,700+,Below 50k
+APP-20334,61.0,38180.95,635.0,self-employed,26.0,single,ontario,43807.74,medical,22544.78,no,2025-03-29,approved,600-700,Below 50k
+APP-20131,43.0,54816.44,800.0,employed,32.1,married,ontario,21069.65,auto loan,25545.3,yes,2025-09-26,pending,700+,50k-80k
+APP-20128,41.0,80936.65,724.0,employed,15.4,divorced,ontario,39833.54,education,32910.82,no,2025-04-15,approved,700+,80k+
+APP-20162,39.0,112429.33,742.0,employed,18.8,single,ontario,46264.25,wedding,8491.03,no,2025-07-20,approved,700+,
+APP-20074,36.0,105843.32,787.0,self-employed,19.6,,ontario,21718.53,debt consolidation,5643.23,no,2025-02-20,approved,700+,
+APP-20387,29.0,40664.36,507.0,retired,2.4,divorced,ontario,28258.27,debt consolidation,22015.72,no,2025-02-10,pending,Below 600,Below 50k
+APP-20228,29.0,118539.09,590.0,unemployed,0.0,single,ontario,40674.54,medical,5915.13,no,2025-07-01,approved,Below 600,
+APP-20274,57.0,68329.7,610.0,retired,19.4,divorced,ontario,3473.27,home renovation,20166.99,no,2025-06-24,approved,600-700,50k-80k
+APP-20156,29.0,92418.03,500.0,self-employed,30.0,single,ontario,32427.33,business,8377.55,no,2025-05-10,denied,Below 600,80k+
+APP-20446,30.0,45573.41,761.0,employed,30.4,married,ontario,18289.74,home renovation,30354.67,no,2025-03-08,approved,700+,Below 50k
+APP-20190,65.0,,767.0,employed,28.6,widowed,ontario,42251.54,wedding,5011.66,no,2025-04-29,approved,700+,
+APP-20212,40.0,48894.81,598.0,employed,13.0,single,ontario,28636.27,home renovation,15431.93,no,2025-05-09,approved,Below 600,Below 50k
+APP-20171,43.0,82620.33,765.0,employed,23.7,divorced,ontario,35100.61,medical,30703.18,no,2025-09-29,approved,700+,80k+
+APP-20015,42.0,63972.02,606.0,self-employed,12.5,married,ontario,4393.35,education,32513.18,no,2025-03-09,approved,600-700,50k-80k
+APP-20409,53.0,101490.03,753.0,unemployed,0.0,married,ontario,44323.84,vacation,25705.92,no,2025-02-14,approved,700+,
+APP-20440,,38479.72,547.0,self-employed,33.2,married,ontario,46653.3,business,1627.4,no,2025-05-10,approved,Below 600,Below 50k
+APP-20088,26.0,22261.86,688.0,unemployed,0.0,single,ontario,15316.1,wedding,27338.68,no,2025-01-30,approved,600-700,Below 50k
+APP-20281,52.0,43243.93,784.0,self-employed,25.9,divorced,ontario,43261.57,auto loan,12728.72,no,2025-08-15,approved,700+,Below 50k
+APP-20028,62.0,65564.54,671.0,unemployed,0.0,widowed,ontario,48924.54,business,19040.05,yes,2025-09-26,pending,600-700,50k-80k
+APP-20125,21.0,95934.34,546.0,student,0.0,widowed,ontario,,debt consolidation,34625.35,no,2025-02-25,approved,Below 600,80k+
+APP-20210,38.0,65226.31,616.0,unemployed,0.0,single,ontario,42144.61,auto loan,38427.33,no,2025-04-06,denied,600-700,50k-80k
+APP-20280,44.0,34523.14,602.0,employed,30.7,single,ontario,48772.88,debt consolidation,11296.02,no,2025-03-31,denied,600-700,Below 50k
+APP-20202,44.0,38884.32,728.0,unemployed,0.0,single,ontario,44457.14,auto loan,11588.28,no,2025-03-01,denied,700+,Below 50k
+APP-20320,56.0,39954.36,663.0,unemployed,0.0,single,ontario,23874.12,debt consolidation,7630.51,no,2025-02-20,denied,600-700,Below 50k
+APP-20240,66.0,72570.69,707.0,employed,29.7,single,ontario,14716.67,vacation,23978.03,no,2025-05-26,approved,700+,50k-80k
+APP-20112,35.0,105074.25,620.0,retired,2.9,married,ontario,10643.45,auto loan,37260.1,no,2025-05-14,approved,600-700,
+APP-20154,,115572.63,543.0,student,0.0,single,ontario,33394.6,business,27832.69,no,2025-03-21,approved,Below 600,
+APP-20038,67.0,109695.13,710.0,self-employed,25.7,divorced,ontario,26399.36,auto loan,2358.91,no,2025-10-19,approved,700+,
+APP-20104,64.0,42066.5,728.0,retired,18.1,married,ontario,23598.5,education,23840.73,no,2025-10-23,pending,700+,Below 50k
+APP-20231,70.0,57478.59,724.0,retired,5.5,married,ontario,35599.46,home renovation,11503.61,no,2025-03-14,approved,700+,50k-80k
+APP-20463,52.0,112839.91,835.0,self-employed,22.8,divorced,ontario,34279.08,debt consolidation,17654.12,no,2025-03-02,pending,700+,
+APP-20472,50.0,85540.75,733.0,employed,23.1,married,ontario,26349.16,wedding,6012.79,no,2025-07-09,denied,700+,80k+
+APP-20289,57.0,242112.18,701.0,employed,1.6,single,ontario,15768.33,home renovation,2580.95,no,2025-02-24,approved,700+,
+APP-20215,74.0,53639.26,854.0,self-employed,29.5,single,ontario,44225.42,education,19209.38,no,2025-07-04,pending,700+,50k-80k
+APP-20478,38.0,39994.57,612.0,employed,27.5,widowed,ontario,18575.03,education,4143.13,no,2025-08-14,approved,600-700,Below 50k
+APP-20454,41.0,23106.6,689.0,student,0.0,divorced,ontario,46971.61,wedding,17995.72,no,2025-01-27,denied,600-700,Below 50k
+APP-20388,71.0,48551.33,695.0,retired,14.4,married,ontario,24033.39,debt consolidation,5940.16,no,2025-02-22,approved,600-700,Below 50k
+APP-20303,30.0,,677.0,retired,21.8,,ontario,46697.1,home renovation,25813.85,yes,2025-04-18,denied,600-700,
+APP-20341,32.0,63491.93,717.0,,7.6,single,ontario,46247.96,vacation,18281.34,no,2025-08-11,approved,700+,50k-80k
+APP-20058,50.0,55856.62,742.0,unemployed,15.3,married,ontario,12840.83,debt consolidation,35803.86,no,2025-07-18,denied,700+,50k-80k
+APP-20358,38.0,52339.54,649.0,retired,32.5,single,ontario,35021.09,vacation,21928.21,no,2025-02-04,approved,600-700,50k-80k
+APP-20391,33.0,88735.75,751.0,self-employed,14.7,married,ontario,41798.62,vacation,5867.2,yes,2025-10-26,approved,700+,80k+
+APP-20306,66.0,63539.08,795.0,employed,28.0,single,ontario,7708.34,vacation,25132.14,no,2025-09-02,approved,700+,50k-80k
+APP-20108,61.0,81675.6,530.0,employed,30.6,single,ontario,36216.2,business,19665.09,no,2025-02-21,pending,Below 600,80k+
+APP-20272,62.0,53359.48,750.0,unemployed,2.6,single,ontario,33695.44,business,26463.81,no,2025-10-18,approved,700+,50k-80k
+APP-20335,22.0,68718.47,789.0,self-employed,13.7,single,ontario,18698.97,vacation,38209.9,yes,2025-04-24,approved,700+,50k-80k
+APP-20497,53.0,31667.53,674.0,employed,32.6,married,ontario,29596.39,business,8137.35,no,2025-06-15,pending,600-700,Below 50k
+APP-20354,27.0,66989.63,721.0,unemployed,33.7,single,ontario,10966.49,education,29189.39,no,2025-02-16,approved,700+,50k-80k
+APP-20488,61.0,36112.48,726.0,unemployed,0.0,married,ontario,16412.93,auto loan,8799.88,no,2025-08-01,denied,700+,Below 50k
+APP-20204,68.0,80553.36,689.0,self-employed,27.0,divorced,ontario,26517.71,auto loan,29999.29,no,2025-10-24,denied,600-700,80k+
+APP-20140,65.0,37500.21,576.0,student,34.9,single,ontario,44840.48,home renovation,4070.24,no,2025-04-07,denied,Below 600,Below 50k
+APP-20137,24.0,77806.25,696.0,unemployed,25.0,single,ontario,23765.98,business,30502.56,no,2025-07-18,approved,600-700,50k-80k
+APP-20367,69.0,63879.79,792.0,employed,28.6,divorced,ontario,14076.0,medical,14969.21,no,2025-10-18,approved,700+,50k-80k
+APP-20465,34.0,35131.0,712.0,retired,19.2,married,ontario,33821.45,auto loan,29910.62,no,2025-06-07,pending,700+,Below 50k
+APP-20197,69.0,39103.16,673.0,student,0.0,single,ontario,39386.42,vacation,36055.15,no,2025-10-26,pending,600-700,Below 50k
+APP-20252,44.0,33050.87,664.0,unemployed,0.0,single,ontario,16405.46,medical,7764.58,no,2025-05-13,approved,600-700,Below 50k
+APP-20211,34.0,56584.29,698.0,unemployed,0.0,single,ontario,39804.26,auto loan,27594.49,no,2025-06-07,approved,600-700,50k-80k
+APP-20238,36.0,25799.92,845.0,self-employed,34.5,single,ontario,8894.15,medical,6957.25,no,,approved,700+,Below 50k
+APP-20176,49.0,94098.99,730.0,retired,27.3,single,ontario,35672.24,medical,6621.85,yes,2025-06-03,approved,700+,80k+
+APP-20041,24.0,52379.99,713.0,employed,10.4,,ontario,8841.64,vacation,35983.03,no,2025-06-05,approved,700+,50k-80k
+APP-20052,19.0,34914.4,846.0,self-employed,33.4,divorced,ontario,4006.56,medical,16886.99,no,2025-04-06,approved,700+,Below 50k
+APP-20082,39.0,34935.62,809.0,unemployed,17.4,divorced,ontario,8914.75,education,8334.99,no,2025-03-05,approved,700+,Below 50k
+APP-20372,32.0,68507.2,748.0,retired,6.4,single,ontario,11833.97,debt consolidation,2122.0,no,2025-03-07,approved,700+,50k-80k
+APP-20044,48.0,36709.46,729.0,self-employed,22.3,married,ontario,4327.72,auto loan,38509.28,no,2025-09-11,pending,700+,Below 50k
+APP-20437,27.0,41694.28,667.0,,22.0,single,ontario,6823.51,business,37352.34,no,2025-03-09,approved,600-700,Below 50k
+APP-20417,22.0,46448.12,638.0,retired,29.4,married,ontario,18033.41,business,15373.22,no,2025-06-26,approved,600-700,Below 50k
+APP-20103,23.0,119771.62,624.0,unemployed,0.0,married,ontario,27396.46,wedding,27433.03,no,2025-05-11,approved,600-700,
+APP-20377,23.0,48113.37,713.0,unemployed,0.0,divorced,ontario,49952.41,medical,24745.15,yes,2025-01-18,approved,700+,Below 50k
+APP-20427,39.0,59607.43,744.0,retired,26.4,divorced,ontario,23306.74,vacation,11987.05,no,2025-08-26,pending,700+,50k-80k
+APP-20067,40.0,39346.62,647.0,retired,30.4,married,ontario,42917.76,debt consolidation,7461.54,no,2025-09-01,denied,600-700,Below 50k
+APP-20225,44.0,41657.65,760.0,unemployed,0.0,divorced,ontario,42586.95,home renovation,33079.14,no,2025-08-21,denied,700+,Below 50k
+APP-20345,71.0,47847.14,733.0,self-employed,7.2,single,ontario,28104.7,education,9543.35,no,2025-06-05,approved,700+,Below 50k
+APP-20226,46.0,71206.31,786.0,,27.9,married,ontario,41073.95,debt consolidation,1699.9,no,2025-01-09,pending,700+,50k-80k
+APP-20445,27.0,37226.53,494.0,retired,31.6,widowed,ontario,17683.81,vacation,28478.66,no,2025-01-10,denied,Below 600,Below 50k
+APP-20458,69.0,32514.47,704.0,employed,19.7,single,ontario,40772.29,wedding,28866.23,no,2025-09-13,approved,700+,Below 50k
+APP-20318,28.0,40359.66,519.0,employed,31.0,divorced,ontario,4798.78,home renovation,15357.88,no,2025-03-20,denied,Below 600,Below 50k
+APP-20016,62.0,56037.19,809.0,retired,13.7,single,ontario,9742.86,auto loan,37583.71,no,2025-03-30,approved,700+,50k-80k
+APP-20113,65.0,41983.15,597.0,retired,22.0,divorced,ontario,15664.33,home renovation,19419.73,yes,2025-05-27,approved,Below 600,Below 50k
+APP-20249,61.0,55114.62,550.0,student,0.0,single,ontario,8402.64,home renovation,26800.34,no,2025-03-13,approved,Below 600,50k-80k
+APP-20145,20.0,35241.32,682.0,retired,31.1,widowed,ontario,39352.14,vacation,5802.45,no,2025-03-07,approved,600-700,Below 50k
+APP-20452,32.0,62970.36,636.0,retired,4.6,divorced,ontario,10194.5,auto loan,9735.97,no,2025-03-20,denied,600-700,50k-80k
+APP-20068,29.0,21596.8,685.0,unemployed,13.8,single,ontario,5356.44,education,2967.51,no,2025-08-16,approved,600-700,Below 50k
+APP-20102,27.0,76398.11,638.0,unemployed,11.3,single,ontario,7735.79,education,37486.0,no,2025-03-17,approved,600-700,50k-80k
+APP-20187,53.0,50559.22,747.0,retired,6.1,married,ontario,49830.94,home renovation,32931.66,no,2025-05-11,pending,700+,50k-80k
+APP-20135,30.0,44103.51,599.0,employed,30.2,married,ontario,19168.39,vacation,22142.86,no,2025-06-11,approved,Below 600,Below 50k
+APP-20331,34.0,34748.19,613.0,student,0.0,single,ontario,1892.28,wedding,41.98,no,2025-04-23,pending,600-700,Below 50k
+APP-20297,63.0,37035.17,665.0,self-employed,14.0,widowed,ontario,16553.17,home renovation,7613.68,no,2025-03-11,pending,600-700,Below 50k
+APP-20431,40.0,62875.85,610.0,unemployed,5.6,single,ontario,17002.64,vacation,4647.08,no,2025-08-26,denied,600-700,50k-80k
+APP-20482,30.0,40495.59,646.0,employed,23.6,widowed,ontario,17808.45,auto loan,36795.04,no,2025-10-13,approved,600-700,Below 50k
+APP-20267,71.0,72733.86,557.0,retired,19.2,divorced,ontario,26646.68,business,16995.59,no,2025-05-23,approved,Below 600,50k-80k
+APP-20119,66.0,53711.92,784.0,employed,2.3,single,ontario,32132.84,business,20657.3,no,2025-01-27,denied,700+,50k-80k
+APP-20426,65.0,69151.44,710.0,retired,1.5,divorced,ontario,45101.36,business,31860.94,no,2025-02-19,denied,700+,50k-80k
+APP-20420,20.0,62788.33,623.0,unemployed,0.0,divorced,ontario,30531.74,medical,7734.93,yes,2025-10-05,denied,600-700,50k-80k
+APP-20138,71.0,92070.43,652.0,employed,28.8,single,ontario,11574.03,auto loan,34404.46,no,2025-07-08,denied,600-700,80k+
+APP-20314,,61777.71,632.0,student,0.0,married,ontario,4656.19,vacation,33763.27,no,2025-07-01,approved,600-700,50k-80k
+APP-20397,46.0,44205.99,631.0,self-employed,19.6,divorced,ontario,12759.25,home renovation,19108.55,no,2025-05-11,denied,600-700,Below 50k
+APP-20365,23.0,47892.61,664.0,employed,17.4,single,ontario,42081.2,debt consolidation,34553.59,no,2025-02-02,approved,600-700,Below 50k
+APP-30570,49.0,32266.64,598.0,retired,21.8,divorced,ontario,25693.8,home renovation,26278.89,no,2025-07-25,approved,Below 600,Below 50k
+APP-20343,22.0,37664.67,748.0,unemployed,18.8,divorced,ontario,38292.38,home renovation,3653.57,no,2025-09-07,pending,700+,Below 50k
+APP-20117,38.0,43135.35,568.0,employed,14.9,single,ontario,43712.32,auto loan,35748.64,no,,pending,Below 600,Below 50k
+APP-20393,69.0,70594.07,710.0,student,0.0,single,ontario,9104.02,business,18904.71,no,2025-04-27,denied,700+,50k-80k
+APP-20322,30.0,55867.24,593.0,,12.9,married,ontario,48004.05,business,31542.0,no,2025-01-28,approved,Below 600,50k-80k
+APP-20160,44.0,108368.61,641.0,student,0.0,divorced,ontario,2883.73,home renovation,31145.34,no,2025-05-05,approved,600-700,
+APP-20461,23.0,46857.7,549.0,,32.0,,ontario,36604.93,vacation,19083.56,no,2025-04-12,pending,Below 600,Below 50k
+APP-20491,22.0,31053.49,734.0,unemployed,0.0,single,ontario,49781.83,auto loan,13278.14,no,2025-05-23,denied,700+,Below 50k
+APP-20219,55.0,29110.23,757.0,unemployed,9.5,divorced,ontario,,medical,13303.81,no,2025-07-31,denied,700+,Below 50k
+APP-20494,22.0,46682.94,725.0,employed,28.2,divorced,ontario,9478.76,medical,16381.31,no,2025-05-03,approved,700+,Below 50k
+APP-20084,,68049.41,707.0,retired,27.6,widowed,ontario,7444.11,auto loan,34390.36,no,2025-07-09,approved,700+,50k-80k
+APP-20245,42.0,36992.09,586.0,self-employed,27.3,single,ontario,32643.53,auto loan,33813.75,yes,2025-05-04,pending,Below 600,Below 50k
+APP-20242,30.0,37919.32,706.0,employed,20.7,married,ontario,15579.51,vacation,10921.19,no,2025-08-16,approved,700+,Below 50k
+APP-20411,49.0,74835.57,690.0,employed,31.4,divorced,ontario,49183.87,education,24232.86,no,2025-06-05,denied,600-700,50k-80k
+APP-20062,37.0,49627.22,711.0,retired,16.1,divorced,ontario,16712.62,medical,38211.22,yes,2025-02-26,approved,700+,Below 50k
+APP-20485,65.0,36041.57,677.0,unemployed,0.0,married,ontario,8293.9,debt consolidation,4852.78,yes,2025-10-12,approved,600-700,Below 50k
+APP-20349,21.0,42692.85,670.0,self-employed,33.3,married,ontario,36671.8,business,4853.83,yes,2025-05-12,pending,600-700,Below 50k
+APP-20133,40.0,97025.9,648.0,student,0.6,single,ontario,46537.27,auto loan,11843.57,no,2025-02-08,approved,600-700,80k+
+APP-20178,46.0,44225.71,823.0,student,5.1,divorced,ontario,44167.31,vacation,7760.22,no,2025-10-27,approved,700+,Below 50k
+APP-20060,25.0,,704.0,employed,34.7,widowed,ontario,47571.82,medical,11249.27,no,2025-10-26,approved,700+,
+APP-20205,47.0,51659.43,678.0,employed,9.7,single,ontario,36634.67,debt consolidation,26224.28,no,2025-04-04,approved,600-700,50k-80k
+APP-20106,40.0,40367.52,636.0,employed,22.3,single,ontario,38458.0,vacation,2829.25,no,2025-02-12,denied,600-700,Below 50k
+APP-20011,58.0,46745.47,527.0,employed,17.0,married,ontario,37350.51,business,5475.04,no,2025-04-10,approved,Below 600,Below 50k
+APP-20056,74.0,27141.97,666.0,student,2.2,single,ontario,49944.05,medical,23284.26,no,2025-04-11,denied,600-700,Below 50k
+APP-20464,19.0,58606.95,680.0,employed,24.2,single,ontario,35107.56,medical,39532.7,yes,2025-10-25,denied,600-700,50k-80k
+APP-20447,41.0,67085.27,692.0,employed,12.3,single,ontario,39898.92,home renovation,33524.6,no,2025-09-08,approved,600-700,50k-80k
+APP-20057,43.0,53928.16,704.0,retired,25.5,,ontario,39248.49,business,31278.39,no,2025-02-15,approved,700+,50k-80k
+APP-20394,31.0,99198.17,709.0,unemployed,0.0,married,ontario,42810.14,auto loan,10546.44,no,2025-06-26,approved,700+,80k+
+APP-20167,44.0,62826.81,613.0,self-employed,15.0,divorced,ontario,28792.07,medical,32303.28,no,2025-10-27,approved,600-700,50k-80k
+APP-20089,28.0,52648.24,710.0,employed,20.7,married,ontario,,auto loan,20989.95,no,2025-08-20,denied,700+,50k-80k
+APP-20273,48.0,30624.85,817.0,unemployed,29.3,married,ontario,29174.17,medical,12483.29,no,2025-06-26,approved,700+,Below 50k
+APP-20025,26.0,61015.19,759.0,employed,0.8,single,ontario,43758.73,business,10863.81,no,2025-02-13,approved,700+,50k-80k
+APP-20115,38.0,74342.78,785.0,employed,12.1,divorced,ontario,19125.01,vacation,1305.73,no,2025-03-10,pending,700+,50k-80k
+APP-20405,74.0,150063.08,644.0,,24.6,married,ontario,33491.31,medical,5758.19,no,2025-10-11,approved,600-700,
+APP-20032,24.0,37293.67,608.0,retired,5.2,married,ontario,30853.07,vacation,8307.81,no,2025-08-23,denied,600-700,Below 50k
+APP-20346,27.0,40502.03,770.0,unemployed,0.0,widowed,ontario,24377.55,business,28129.5,no,2025-10-11,denied,700+,Below 50k
+APP-20433,28.0,30474.6,716.0,,32.1,divorced,ontario,13371.25,medical,3287.65,no,2025-01-05,approved,700+,Below 50k
+APP-20356,34.0,45353.93,755.0,self-employed,13.4,divorced,ontario,2654.5,auto loan,28054.9,no,2025-01-20,approved,700+,Below 50k
+APP-20255,48.0,43713.29,736.0,student,0.0,divorced,ontario,35866.95,wedding,23203.43,yes,2025-10-20,approved,700+,Below 50k
+APP-20191,56.0,54595.53,666.0,self-employed,13.3,single,ontario,2764.28,debt consolidation,11926.55,no,2025-10-16,approved,600-700,50k-80k
+APP-20158,72.0,45503.11,606.0,retired,0.9,married,ontario,18639.6,business,783.47,no,2025-01-30,approved,600-700,Below 50k
+APP-20362,25.0,51868.89,552.0,self-employed,32.0,single,ontario,44256.76,debt consolidation,872.2,no,2025-07-24,approved,Below 600,50k-80k
+APP-20456,49.0,35195.08,632.0,retired,31.7,single,ontario,26514.09,education,31514.5,no,2025-09-22,approved,600-700,Below 50k
+APP-20198,21.0,38809.92,805.0,unemployed,0.0,divorced,ontario,16843.81,education,16708.09,no,2025-04-12,approved,700+,Below 50k
+APP-20129,51.0,44393.86,599.0,retired,31.3,divorced,ontario,32448.44,medical,38173.93,no,2025-08-26,pending,Below 600,Below 50k
+APP-20476,63.0,65110.76,698.0,employed,0.1,divorced,ontario,26248.02,business,544.59,no,2025-06-12,approved,600-700,50k-80k
+APP-20124,67.0,80615.36,708.0,self-employed,17.2,divorced,ontario,23218.45,medical,32374.21,yes,2025-03-25,approved,700+,80k+
+APP-20340,57.0,35489.04,612.0,self-employed,14.3,divorced,ontario,44140.06,wedding,12357.72,no,2025-04-21,denied,600-700,Below 50k
+APP-20279,33.0,108460.87,637.0,,10.6,married,ontario,34224.29,auto loan,4835.66,no,2025-08-13,denied,600-700,
+APP-20263,,41734.17,665.0,retired,10.8,married,ontario,46764.99,vacation,22233.8,no,2025-01-07,approved,600-700,Below 50k
+APP-20099,62.0,35614.33,696.0,student,10.0,widowed,ontario,39085.66,medical,25549.29,yes,,approved,600-700,Below 50k
+APP-20269,25.0,181571.02,595.0,unemployed,0.0,divorced,ontario,11908.77,auto loan,15378.52,no,2025-05-13,denied,Below 600,
+APP-20300,32.0,40207.77,756.0,employed,20.2,divorced,ontario,11434.41,business,10845.49,no,2025-09-13,denied,700+,Below 50k
+APP-20470,62.0,57713.74,711.0,employed,20.5,married,ontario,10331.27,auto loan,5928.42,no,2025-05-05,approved,700+,50k-80k
+APP-20379,54.0,85453.35,686.0,retired,8.9,divorced,ontario,15171.25,home renovation,11184.69,no,2025-10-21,approved,600-700,80k+
+APP-20404,64.0,46333.31,684.0,self-employed,28.3,single,ontario,39675.51,medical,5547.49,no,,approved,600-700,Below 50k
+APP-20147,61.0,27711.15,717.0,self-employed,11.6,single,ontario,30496.93,business,27923.59,no,2025-08-06,denied,700+,Below 50k
+APP-20181,45.0,,873.0,student,34.5,married,ontario,35665.12,home renovation,13819.92,no,2025-05-18,approved,700+,
+APP-20359,39.0,43307.7,656.0,student,0.0,divorced,ontario,14052.01,home renovation,36520.63,yes,2025-01-20,denied,600-700,Below 50k
+APP-20304,60.0,47568.32,537.0,student,0.0,divorced,ontario,25284.41,debt consolidation,34930.87,no,2025-01-28,denied,Below 600,Below 50k
+APP-20241,65.0,38900.27,696.0,student,0.0,single,ontario,36941.06,auto loan,12477.38,no,2025-01-08,approved,600-700,Below 50k
+APP-20248,33.0,45787.13,677.0,retired,20.7,widowed,ontario,46990.53,education,20972.71,yes,2025-06-12,approved,600-700,Below 50k
+APP-20326,61.0,28755.22,662.0,,8.2,divorced,ontario,28357.47,business,32474.94,no,2025-04-12,approved,600-700,Below 50k
+APP-20462,25.0,79710.49,623.0,student,12.2,,ontario,30269.13,business,32396.99,no,2025-06-26,approved,600-700,50k-80k
+APP-20109,,30922.74,624.0,unemployed,0.0,single,ontario,29562.24,medical,9428.73,no,2025-01-07,denied,600-700,Below 50k
+APP-20378,68.0,48301.1,746.0,unemployed,5.8,single,ontario,48572.52,vacation,21271.24,yes,2025-07-05,approved,700+,Below 50k
+APP-20004,67.0,67631.7,689.0,employed,19.2,single,ontario,12284.84,debt consolidation,36365.13,no,2025-01-21,approved,600-700,50k-80k
+APP-20410,58.0,68645.22,711.0,student,0.0,single,ontario,12550.37,debt consolidation,12821.4,no,2025-02-20,approved,700+,50k-80k
+APP-20195,60.0,60675.04,625.0,retired,7.5,married,ontario,24687.09,business,63.4,no,2025-01-26,approved,600-700,50k-80k
+APP-20083,67.0,99041.18,611.0,self-employed,16.0,widowed,ontario,17413.13,auto loan,37570.98,no,2025-04-04,approved,600-700,80k+
+APP-20261,73.0,,650.0,unemployed,24.9,divorced,ontario,4436.55,wedding,11830.03,no,2025-02-12,pending,600-700,
+APP-20054,52.0,49622.74,759.0,retired,13.8,widowed,ontario,48464.74,business,33691.81,no,2025-01-20,pending,700+,Below 50k
+APP-20262,68.0,64311.23,743.0,retired,6.1,married,ontario,26868.09,medical,37252.11,no,2025-08-05,denied,700+,50k-80k
+APP-20085,57.0,77205.89,632.0,student,0.0,married,ontario,16916.13,business,31723.04,no,2025-06-30,approved,600-700,50k-80k
+APP-20442,71.0,98764.42,643.0,employed,18.7,single,ontario,48701.42,home renovation,29264.66,no,2025-08-04,approved,600-700,80k+
+APP-20180,48.0,46890.52,645.0,employed,10.4,married,ontario,37928.92,wedding,12744.7,no,2025-01-08,pending,600-700,Below 50k
+APP-20500,45.0,,,retired,3.1,married,ontario,41820.05,education,12235.02,no,2025-01-22,approved,,
+APP-20230,,,577.0,retired,21.3,,ontario,24741.77,vacation,28602.51,no,2025-03-06,denied,Below 600,
+APP-20496,68.0,116638.42,618.0,self-employed,31.3,single,ontario,25928.08,home renovation,12992.27,no,2025-05-29,pending,600-700,
+APP-20234,,71451.17,678.0,employed,17.7,married,ontario,26226.2,debt consolidation,32215.67,no,2025-04-06,denied,600-700,50k-80k
+APP-20075,67.0,,690.0,student,13.2,married,ontario,43321.91,medical,4678.67,yes,2025-02-20,approved,600-700,
+APP-20471,26.0,71240.88,682.0,unemployed,32.1,married,ontario,7382.96,auto loan,34381.94,no,,approved,600-700,50k-80k
+APP-20416,64.0,35305.39,656.0,employed,3.5,widowed,ontario,21652.22,wedding,21996.76,no,2025-08-18,denied,600-700,Below 50k
+APP-20285,65.0,31369.45,850.0,student,32.8,divorced,ontario,8734.0,home renovation,1574.14,no,2025-04-23,approved,700+,Below 50k
+APP-20324,21.0,40749.62,715.0,employed,16.2,widowed,ontario,30502.65,business,2884.38,no,2025-07-18,denied,700+,Below 50k
+APP-20024,59.0,,712.0,retired,11.9,widowed,ontario,4514.09,auto loan,9716.1,no,2025-07-21,approved,700+,
+APP-20421,40.0,,529.0,,14.7,married,ontario,44871.98,education,13793.3,yes,2025-07-15,approved,Below 600,
+APP-20155,47.0,47457.22,564.0,unemployed,0.0,single,ontario,44855.43,vacation,23387.82,no,2025-08-18,denied,Below 600,Below 50k
+APP-20438,21.0,31819.03,765.0,unemployed,0.0,married,ontario,30796.67,education,24112.24,no,,approved,700+,Below 50k
+APP-20192,70.0,32917.39,613.0,unemployed,0.0,single,ontario,30972.59,auto loan,38880.43,yes,2025-05-21,approved,600-700,Below 50k
+APP-20288,33.0,56720.15,703.0,employed,27.2,single,ontario,49051.35,debt consolidation,38957.4,no,2025-09-12,denied,700+,50k-80k
+APP-20019,74.0,95864.26,692.0,student,9.6,single,ontario,48781.84,auto loan,6764.04,no,2025-09-07,denied,600-700,80k+
+APP-20299,56.0,50574.95,822.0,self-employed,27.7,widowed,ontario,8958.13,business,11423.18,no,2025-09-24,approved,700+,50k-80k
+APP-20051,23.0,57764.83,584.0,self-employed,25.9,widowed,ontario,14891.75,debt consolidation,1130.82,no,2025-08-02,approved,Below 600,50k-80k
+APP-20039,67.0,27629.55,761.0,retired,4.0,divorced,ontario,49275.76,home renovation,2104.07,no,2025-05-19,denied,700+,Below 50k
+APP-20194,72.0,39801.53,606.0,self-employed,1.0,single,ontario,33992.8,medical,21610.52,no,2025-10-17,approved,600-700,Below 50k
+APP-20291,32.0,64578.5,662.0,student,15.3,divorced,ontario,24894.99,home renovation,16823.06,no,2025-09-22,approved,600-700,50k-80k
+APP-20189,66.0,59640.45,661.0,employed,21.3,divorced,ontario,26927.11,business,6803.28,no,2025-09-27,pending,600-700,50k-80k
+APP-20498,61.0,36123.89,624.0,employed,23.4,married,ontario,18723.33,wedding,6492.22,no,2025-09-23,denied,600-700,Below 50k
+APP-20006,26.0,32199.01,609.0,employed,33.5,divorced,ontario,22878.79,medical,7183.08,no,2025-07-25,approved,600-700,Below 50k
+APP-20076,73.0,57106.61,635.0,employed,11.8,married,ontario,20730.7,vacation,21128.91,yes,2025-02-18,approved,600-700,50k-80k
+APP-20143,37.0,41834.41,651.0,student,0.0,single,ontario,49698.4,medical,25167.83,no,2025-08-11,approved,600-700,Below 50k
+APP-20048,27.0,,799.0,employed,6.9,divorced,ontario,38998.65,auto loan,19065.09,yes,2025-01-23,approved,700+,
+APP-20047,30.0,43906.96,702.0,,17.0,married,ontario,15630.39,vacation,20202.13,no,2025-01-16,pending,700+,Below 50k
+APP-20071,54.0,26983.26,659.0,student,0.0,married,ontario,29595.29,vacation,20617.93,no,2025-05-01,denied,600-700,Below 50k
+APP-30081,53.0,,642.0,student,0.0,single,ontario,40880.52,debt consolidation,13063.18,no,2025-10-05,pending,600-700,
+APP-20080,20.0,38870.08,557.0,self-employed,15.3,divorced,ontario,45632.82,auto loan,4953.96,yes,2025-02-22,approved,Below 600,Below 50k
+APP-20031,57.0,80134.97,583.0,employed,23.0,divorced,ontario,35890.39,auto loan,5877.21,no,2025-09-04,denied,Below 600,80k+
+APP-20012,61.0,92174.57,641.0,self-employed,9.0,divorced,ontario,,wedding,20795.27,yes,2025-04-23,pending,600-700,80k+
+APP-20360,45.0,35521.29,896.0,retired,7.4,single,ontario,39563.2,wedding,10865.13,no,2025-07-29,pending,700+,Below 50k
+APP-20487,52.0,,774.0,,17.7,single,ontario,47437.89,vacation,10709.91,no,2025-02-27,approved,700+,
+APP-20459,46.0,51353.98,750.0,self-employed,11.1,married,ontario,34157.51,wedding,19440.96,yes,2025-05-07,approved,700+,50k-80k
+APP-20270,33.0,66464.52,695.0,self-employed,15.9,single,ontario,37593.39,business,7305.79,no,,approved,600-700,50k-80k
+APP-20116,20.0,65161.18,712.0,unemployed,0.0,widowed,ontario,11812.67,home renovation,30608.28,no,2025-07-15,approved,700+,50k-80k
+APP-20026,32.0,113787.75,641.0,self-employed,11.3,married,ontario,11478.46,auto loan,29595.72,no,2025-06-15,approved,600-700,
+APP-20439,63.0,82894.48,624.0,retired,16.8,single,ontario,21111.17,vacation,22840.72,no,2025-07-13,approved,600-700,80k+
+APP-20196,29.0,86640.64,485.0,self-employed,29.0,married,ontario,23390.06,wedding,17157.21,no,2025-04-16,denied,Below 600,80k+
+APP-20271,35.0,50758.81,802.0,student,33.4,divorced,ontario,49749.88,medical,36080.63,no,2025-01-21,denied,700+,50k-80k
+APP-20046,73.0,54549.71,719.0,student,0.0,divorced,ontario,22293.49,medical,30012.38,yes,2025-02-11,approved,700+,50k-80k
+APP-20435,32.0,49136.93,736.0,unemployed,0.0,divorced,ontario,15207.42,education,16645.92,no,2025-01-25,approved,700+,Below 50k
+APP-20366,25.0,48885.29,663.0,retired,15.1,widowed,ontario,48182.39,vacation,28726.06,no,2025-06-07,approved,600-700,Below 50k
+APP-20407,48.0,105293.37,683.0,employed,26.1,single,ontario,4782.71,medical,3100.87,no,2025-10-11,pending,600-700,
+APP-20479,42.0,42382.73,587.0,self-employed,5.0,,ontario,35657.04,business,6862.72,no,2025-05-02,approved,Below 600,Below 50k
+APP-20493,20.0,70613.27,683.0,employed,24.1,single,ontario,18632.97,wedding,9223.39,no,2025-02-03,denied,600-700,50k-80k
+APP-20390,36.0,53785.36,545.0,retired,21.2,single,ontario,47251.38,debt consolidation,38693.21,no,2025-08-13,approved,Below 600,50k-80k
+APP-20069,42.0,72382.91,537.0,employed,32.9,,ontario,35344.95,education,29200.91,no,2025-09-17,denied,Below 600,50k-80k
+APP-20022,61.0,65429.96,767.0,self-employed,22.3,single,ontario,43281.55,debt consolidation,39971.88,no,2025-02-04,approved,700+,50k-80k
+APP-20078,47.0,52371.93,655.0,,9.7,married,ontario,37747.31,vacation,34508.16,no,2025-08-24,pending,600-700,50k-80k
+APP-20307,45.0,45431.79,710.0,employed,2.0,single,ontario,30504.79,education,22274.95,no,2025-06-23,pending,700+,Below 50k
+APP-20455,57.0,33954.34,583.0,self-employed,29.9,single,ontario,47219.78,wedding,12022.78,yes,2025-01-06,denied,Below 600,Below 50k
+APP-20237,28.0,66296.46,625.0,employed,33.1,married,ontario,16223.41,vacation,14498.09,no,2025-06-28,approved,600-700,50k-80k
+APP-20292,61.0,59688.22,672.0,unemployed,0.0,married,ontario,2518.08,home renovation,21171.95,no,2025-03-24,approved,600-700,50k-80k
+APP-20403,38.0,22631.98,544.0,retired,32.2,married,ontario,40665.3,vacation,38291.46,no,2025-08-10,pending,Below 600,Below 50k
+APP-20059,34.0,59081.8,620.0,retired,14.0,married,ontario,4573.52,auto loan,20158.85,no,2025-03-05,approved,600-700,50k-80k
+APP-20126,65.0,41190.5,703.0,retired,8.2,widowed,ontario,23114.14,education,21827.13,no,2025-01-03,approved,700+,Below 50k
+APP-20229,19.0,25320.12,646.0,employed,14.2,divorced,ontario,30558.04,business,35663.91,no,2025-10-27,approved,600-700,Below 50k
+APP-20283,67.0,35016.35,618.0,retired,34.7,widowed,ontario,4460.11,vacation,32663.07,no,2025-08-30,approved,600-700,Below 50k
+APP-20043,23.0,58181.12,819.0,employed,3.7,divorced,ontario,5536.51,vacation,5969.0,no,2025-06-23,approved,700+,50k-80k
+APP-20005,54.0,29061.16,579.0,employed,3.5,married,ontario,10474.43,vacation,19305.48,yes,2025-05-26,pending,Below 600,Below 50k
+APP-20122,34.0,90019.94,523.0,employed,21.4,single,ontario,7952.98,medical,38978.29,yes,2025-05-18,approved,Below 600,80k+
+APP-20169,44.0,107996.96,763.0,employed,9.3,single,ontario,14034.56,home renovation,2668.47,no,2025-04-07,denied,700+,
+APP-20141,45.0,39118.87,687.0,self-employed,11.5,divorced,ontario,35382.79,debt consolidation,12711.68,no,2025-03-09,approved,600-700,Below 50k
+APP-20315,69.0,29667.23,641.0,employed,22.5,married,ontario,21874.96,auto loan,15092.36,no,2025-09-01,approved,600-700,Below 50k
+APP-20065,27.0,70286.27,678.0,unemployed,0.0,divorced,ontario,26989.38,business,37636.88,no,2025-04-01,approved,600-700,50k-80k
+APP-20333,43.0,70654.28,628.0,retired,23.2,married,ontario,26772.07,wedding,4330.3,no,2025-05-16,approved,600-700,50k-80k
+APP-20110,29.0,54686.88,588.0,retired,15.1,divorced,ontario,22307.22,auto loan,7521.79,no,2025-04-30,pending,Below 600,50k-80k
+APP-20256,28.0,52878.68,686.0,employed,32.9,widowed,ontario,33496.38,debt consolidation,15680.94,no,2025-08-16,approved,600-700,50k-80k
+APP-20282,69.0,47608.73,669.0,unemployed,0.0,married,ontario,31083.98,medical,18169.58,no,2025-08-12,approved,600-700,Below 50k
+APP-20206,46.0,,680.0,employed,32.7,married,ontario,17112.73,business,11415.55,no,2025-09-12,pending,600-700,
+APP-20007,55.0,23723.8,627.0,self-employed,13.0,single,ontario,33212.57,business,18363.72,yes,2025-05-25,denied,600-700,Below 50k
+APP-20287,66.0,46064.63,625.0,student,31.1,married,ontario,39307.93,business,26485.58,no,2025-07-13,approved,600-700,Below 50k
+APP-20330,25.0,34229.63,715.0,employed,3.8,married,ontario,46133.57,debt consolidation,12802.63,no,2025-08-14,denied,700+,Below 50k
+APP-20260,51.0,54394.6,735.0,student,0.0,,ontario,25867.35,home renovation,13107.52,no,2025-04-28,approved,700+,50k-80k
+APP-20123,22.0,59188.07,737.0,self-employed,19.6,single,ontario,46788.64,medical,12263.8,no,2025-07-17,denied,700+,50k-80k
+APP-20079,33.0,16651.95,626.0,student,0.0,divorced,ontario,42581.16,vacation,15862.15,no,2025-06-21,denied,600-700,Below 50k
+APP-20402,32.0,40988.23,640.0,unemployed,8.2,divorced,ontario,3245.89,wedding,19534.48,no,2025-09-26,approved,600-700,Below 50k
+APP-20152,65.0,49630.27,645.0,retired,26.6,single,ontario,34979.36,auto loan,20215.85,no,2025-03-14,approved,600-700,Below 50k
+APP-20344,46.0,41546.12,646.0,retired,19.5,married,ontario,14958.15,business,20942.2,yes,2025-05-15,approved,600-700,Below 50k
+APP-20164,36.0,40915.77,741.0,student,27.7,divorced,ontario,18852.49,auto loan,30537.2,no,2025-09-28,approved,700+,Below 50k
+APP-20451,63.0,61326.47,627.0,self-employed,4.4,divorced,ontario,44525.72,auto loan,12790.68,no,2025-02-05,approved,600-700,50k-80k
+APP-20266,30.0,42362.38,610.0,student,0.0,married,ontario,46035.86,business,5222.16,no,2025-09-05,approved,600-700,Below 50k
+APP-20468,74.0,68056.5,566.0,student,10.9,married,ontario,39930.56,auto loan,19917.35,no,2025-01-06,denied,Below 600,50k-80k
+APP-20329,29.0,33328.16,747.0,employed,27.9,married,ontario,40377.09,home renovation,32278.58,no,2025-04-14,approved,700+,Below 50k
+APP-20144,29.0,63085.38,620.0,self-employed,7.7,single,ontario,28463.08,home renovation,31015.01,no,2025-02-14,approved,600-700,50k-80k
+APP-20302,53.0,93240.16,806.0,retired,16.1,single,ontario,5897.46,auto loan,18510.34,no,2025-05-27,approved,700+,80k+
+APP-20305,26.0,92538.37,639.0,retired,4.1,single,ontario,44611.19,education,29047.56,no,2025-03-23,approved,600-700,80k+
+APP-20200,25.0,48268.69,602.0,student,13.8,single,ontario,22375.11,education,2626.58,no,2025-06-03,denied,600-700,Below 50k
+APP-20042,24.0,48053.97,773.0,unemployed,0.0,,ontario,46624.94,auto loan,26952.23,no,2025-09-27,denied,700+,Below 50k
+APP-20295,66.0,41308.87,667.0,self-employed,4.0,married,ontario,6261.02,medical,36548.13,no,2025-09-14,approved,600-700,Below 50k
+APP-20408,56.0,77761.65,700.0,student,27.1,single,ontario,29563.33,home renovation,14877.82,no,2025-09-17,approved,600-700,50k-80k
+APP-20339,73.0,62116.67,773.0,retired,16.4,married,ontario,33076.66,vacation,26527.66,no,2025-10-01,pending,700+,50k-80k
+APP-20232,47.0,67637.28,643.0,student,1.5,single,ontario,7116.53,education,32563.26,yes,2025-07-25,approved,600-700,50k-80k
+APP-20246,55.0,73445.95,691.0,retired,4.1,single,ontario,28293.69,wedding,15750.9,no,2025-09-06,approved,600-700,50k-80k
+APP-20385,65.0,64895.84,515.0,unemployed,0.0,married,ontario,1886.08,home renovation,10409.73,no,2025-05-13,approved,Below 600,50k-80k
+APP-20350,58.0,45419.71,576.0,unemployed,17.7,married,ontario,15273.4,auto loan,10685.88,no,2025-02-23,approved,Below 600,Below 50k
+APP-20321,25.0,123626.74,649.0,retired,5.9,single,ontario,10235.23,medical,13300.41,no,,pending,600-700,
+APP-20264,61.0,113086.7,760.0,,21.6,married,ontario,36126.21,medical,22500.15,no,2025-08-21,approved,700+,
+APP-20030,58.0,,575.0,retired,17.9,single,ontario,27362.79,debt consolidation,9687.44,no,2025-04-29,approved,Below 600,
+APP-20239,67.0,76654.52,718.0,unemployed,0.0,single,ontario,45054.91,medical,7607.04,yes,2025-09-23,denied,700+,50k-80k
+APP-20251,36.0,77252.16,754.0,employed,1.4,widowed,ontario,10271.86,education,7599.02,no,2025-04-09,approved,700+,50k-80k
+APP-20163,69.0,29356.41,590.0,self-employed,19.5,single,ontario,35154.94,auto loan,18908.43,no,2025-07-18,pending,Below 600,Below 50k
+APP-20150,20.0,46333.31,652.0,student,10.6,single,ontario,49184.56,education,19988.08,no,2025-04-06,pending,600-700,Below 50k
+APP-20386,72.0,40090.24,600.0,unemployed,0.0,divorced,ontario,29147.09,wedding,31625.78,no,2025-09-01,approved,Below 600,Below 50k
+APP-20382,44.0,73351.3,699.0,self-employed,8.6,single,ontario,12475.12,auto loan,6144.36,no,2025-03-17,denied,600-700,50k-80k
+APP-20095,35.0,56640.02,625.0,student,0.0,single,ontario,10176.08,wedding,32778.9,no,2025-01-21,denied,600-700,50k-80k
+APP-20222,50.0,43129.68,718.0,self-employed,24.5,divorced,ontario,27351.22,business,35781.92,no,2025-04-25,pending,700+,Below 50k
+APP-20086,59.0,56214.1,645.0,retired,14.8,single,ontario,6879.97,business,9210.22,no,2025-10-15,denied,600-700,50k-80k
+APP-20188,57.0,34684.02,628.0,student,0.0,single,ontario,24774.44,medical,922.65,no,2025-07-28,approved,600-700,Below 50k
+APP-20090,57.0,42246.81,695.0,student,0.0,married,ontario,33849.5,debt consolidation,33277.76,no,2025-03-01,approved,600-700,Below 50k
+APP-20327,40.0,52557.81,711.0,student,0.0,divorced,ontario,27833.62,auto loan,36832.19,no,2025-02-26,approved,700+,50k-80k
+APP-20035,26.0,73410.75,625.0,unemployed,0.0,married,ontario,8138.29,debt consolidation,23228.21,no,2025-03-18,approved,600-700,50k-80k
+APP-20218,44.0,73437.73,583.0,self-employed,28.0,widowed,ontario,44430.52,auto loan,31456.71,no,2025-07-20,approved,Below 600,50k-80k
+APP-20073,52.0,53810.32,723.0,unemployed,0.0,,ontario,24456.24,auto loan,636.42,no,2025-07-06,denied,700+,50k-80k
+APP-20221,28.0,49970.29,793.0,student,18.4,divorced,ontario,49408.88,home renovation,15666.5,no,2025-03-09,approved,700+,Below 50k
+APP-20311,43.0,34821.32,640.0,employed,18.4,widowed,ontario,9855.03,auto loan,29825.0,no,2025-03-14,pending,600-700,Below 50k
+APP-20383,65.0,86574.31,650.0,self-employed,29.0,widowed,ontario,13350.42,vacation,23223.63,no,2025-01-07,pending,600-700,80k+
+APP-20477,69.0,49371.88,485.0,student,0.0,divorced,ontario,16150.25,business,13333.95,no,2025-04-04,denied,Below 600,Below 50k
+APP-20013,53.0,18441.26,802.0,student,0.0,single,ontario,39132.47,business,26996.75,no,2025-07-22,pending,700+,Below 50k
+APP-20199,47.0,57473.39,736.0,student,0.0,single,ontario,25837.76,auto loan,28293.87,no,2025-04-13,approved,700+,50k-80k
+APP-20214,72.0,57684.46,694.0,student,0.0,single,ontario,6485.49,auto loan,3575.75,yes,2025-04-07,pending,600-700,50k-80k
+APP-20449,31.0,60844.59,692.0,employed,31.0,single,ontario,10443.94,education,1409.87,no,2025-10-21,approved,600-700,50k-80k
+APP-20235,72.0,87442.65,773.0,retired,26.7,single,ontario,43866.36,debt consolidation,16350.97,no,2025-02-15,approved,700+,80k+
+APP-20428,19.0,52247.34,759.0,self-employed,19.7,divorced,ontario,27672.53,education,2985.48,no,2025-04-27,denied,700+,50k-80k
+APP-20355,20.0,70102.48,720.0,student,0.0,widowed,ontario,17362.46,home renovation,38587.38,no,2025-06-27,approved,700+,50k-80k
+APP-20398,24.0,99355.38,671.0,employed,6.5,widowed,ontario,48899.5,business,9299.03,no,2025-08-16,denied,600-700,80k+
+APP-20097,57.0,76772.69,722.0,retired,29.7,divorced,ontario,49422.47,business,8524.45,no,2025-10-08,approved,700+,50k-80k
+APP-20486,58.0,50053.72,802.0,unemployed,0.0,divorced,ontario,,vacation,19145.88,no,2025-05-04,approved,700+,50k-80k
+APP-20298,56.0,40217.84,644.0,self-employed,17.9,single,ontario,49594.76,wedding,27078.48,no,2025-07-16,denied,600-700,Below 50k
+APP-20064,21.0,61636.35,564.0,unemployed,0.0,married,ontario,11958.3,auto loan,37440.98,no,2025-01-25,denied,Below 600,50k-80k
+APP-20223,52.0,40784.97,733.0,,17.7,widowed,ontario,26177.45,medical,4160.42,no,2025-10-03,denied,700+,Below 50k
+APP-20096,33.0,38157.25,537.0,unemployed,14.7,single,ontario,19787.46,home renovation,18399.5,no,,denied,Below 600,Below 50k
+APP-20014,36.0,41961.0,574.0,student,0.0,widowed,ontario,19909.28,auto loan,7031.18,no,2025-01-08,approved,Below 600,Below 50k
+APP-20018,52.0,58901.98,792.0,retired,0.7,married,ontario,21502.41,wedding,27350.95,no,2025-08-02,approved,700+,50k-80k
+APP-20370,19.0,48439.57,700.0,unemployed,0.0,divorced,ontario,26498.74,auto loan,9554.97,no,2025-04-07,approved,600-700,Below 50k
+APP-20247,42.0,86050.6,497.0,unemployed,26.3,single,ontario,1540.18,education,28346.08,no,2025-02-26,approved,Below 600,80k+
+APP-20396,64.0,79539.98,646.0,employed,27.6,divorced,ontario,17529.99,business,21226.8,no,2025-06-15,approved,600-700,50k-80k
+APP-20208,74.0,17986.06,812.0,student,13.0,single,ontario,44603.93,medical,26781.92,no,2025-04-12,approved,700+,Below 50k
+APP-20091,54.0,78385.62,613.0,self-employed,1.7,single,ontario,14214.37,wedding,29158.44,no,2025-09-12,approved,600-700,50k-80k
+APP-20308,25.0,40212.39,648.0,unemployed,17.6,single,ontario,40599.19,vacation,22868.38,no,2025-03-04,approved,600-700,Below 50k
+APP-20467,51.0,56499.29,465.0,student,19.9,widowed,ontario,49122.24,debt consolidation,23142.82,no,2025-01-21,pending,Below 600,50k-80k
+APP-20368,48.0,32265.02,714.0,student,0.0,married,ontario,23270.37,home renovation,31332.13,no,2025-08-27,approved,700+,Below 50k
+APP-20040,34.0,87097.19,548.0,retired,21.8,,ontario,28585.57,vacation,27667.72,no,2025-05-08,approved,Below 600,80k+
+APP-20087,66.0,47945.05,720.0,retired,3.4,widowed,ontario,29351.18,medical,24402.77,no,2025-05-10,approved,700+,Below 50k
+APP-20182,51.0,42133.2,625.0,self-employed,25.7,married,ontario,13759.51,home renovation,21103.21,no,2025-03-01,denied,600-700,Below 50k
+APP-20348,29.0,29859.89,786.0,employed,5.4,divorced,ontario,32871.17,vacation,25938.6,no,2025-02-13,approved,700+,Below 50k
+APP-20146,22.0,38240.88,704.0,retired,19.8,single,ontario,9631.19,education,34734.74,no,2025-06-09,approved,700+,Below 50k
+APP-20159,24.0,50226.74,654.0,employed,4.3,married,ontario,9960.96,vacation,5178.36,no,2025-06-24,approved,600-700,50k-80k
+APP-20413,42.0,48860.81,654.0,retired,12.9,single,ontario,39183.56,vacation,7921.76,no,2025-08-15,approved,600-700,Below 50k
+APP-20374,54.0,,757.0,employed,8.8,married,ontario,26425.44,debt consolidation,25935.57,no,2025-08-21,approved,700+,
+APP-20375,40.0,37211.22,642.0,student,15.2,divorced,ontario,5780.01,vacation,20562.49,no,2025-05-09,pending,600-700,Below 50k
+APP-20357,57.0,74500.83,725.0,retired,0.7,divorced,ontario,22040.0,vacation,35982.77,no,2025-05-08,approved,700+,50k-80k
+APP-20201,53.0,59257.5,616.0,retired,1.3,single,ontario,30815.51,debt consolidation,33533.3,no,2025-01-18,approved,600-700,50k-80k
+APP-20293,39.0,60246.81,715.0,student,0.0,married,ontario,,medical,20613.03,no,2025-05-21,approved,700+,50k-80k
+APP-20072,40.0,67867.38,769.0,retired,12.8,single,ontario,48428.08,wedding,4387.93,yes,2025-10-20,approved,700+,50k-80k
+APP-20389,22.0,50328.8,490.0,retired,0.2,divorced,ontario,8447.63,business,13430.32,no,2025-09-08,approved,Below 600,50k-80k
+APP-20425,74.0,42653.25,,employed,2.1,married,ontario,40001.94,home renovation,12889.52,no,2025-04-28,denied,,Below 50k
+APP-20371,73.0,116828.32,710.0,self-employed,5.5,divorced,ontario,13685.66,vacation,21316.57,no,2025-03-22,approved,700+,
+APP-20400,54.0,44003.48,614.0,,18.6,divorced,ontario,9492.57,medical,27782.7,no,2025-01-18,approved,600-700,Below 50k
+APP-20489,73.0,20931.88,891.0,employed,4.4,divorced,ontario,16110.63,wedding,28129.44,no,2025-04-16,approved,700+,Below 50k
+APP-20474,69.0,44930.68,692.0,retired,29.3,married,ontario,25294.68,vacation,7532.65,no,2025-09-29,denied,600-700,Below 50k
+APP-20352,45.0,74707.58,756.0,self-employed,1.0,widowed,ontario,3621.61,business,19833.52,no,2025-10-07,approved,700+,50k-80k
+APP-20395,35.0,89012.65,502.0,student,0.0,single,ontario,2956.73,medical,20580.46,no,2025-10-23,approved,Below 600,80k+
+APP-20134,57.0,50659.62,702.0,employed,9.3,divorced,ontario,27460.21,medical,29665.91,no,2025-10-26,approved,700+,50k-80k
+APP-20061,60.0,44446.07,601.0,retired,29.2,widowed,ontario,20451.66,education,39490.2,no,2025-07-03,denied,600-700,Below 50k
+APP-20460,35.0,34648.48,579.0,employed,20.3,married,ontario,17666.68,medical,15779.09,no,2025-03-01,approved,Below 600,Below 50k
+APP-20490,46.0,40497.0,730.0,employed,13.3,married,ontario,6936.1,medical,22065.33,no,2025-09-24,denied,700+,Below 50k
+APP-20101,65.0,39015.33,702.0,employed,23.4,divorced,ontario,19934.16,education,38706.97,no,2025-05-07,pending,700+,Below 50k
+APP-20020,44.0,97456.59,791.0,employed,33.7,single,ontario,45588.67,medical,23403.99,no,2025-07-16,approved,700+,80k+
+APP-20392,68.0,,758.0,student,0.0,single,ontario,41747.46,wedding,7547.21,no,2025-09-20,approved,700+,
+APP-20473,30.0,33924.9,508.0,unemployed,0.0,widowed,ontario,44398.54,auto loan,15107.84,no,2025-02-01,denied,Below 600,Below 50k
+APP-20265,37.0,22378.8,659.0,unemployed,28.1,married,ontario,47841.73,vacation,7635.64,yes,2025-05-31,pending,600-700,Below 50k
+APP-20277,25.0,23239.31,506.0,retired,21.7,divorced,ontario,45527.18,medical,13530.85,no,2025-08-10,denied,Below 600,Below 50k
+APP-20009,66.0,59033.64,827.0,unemployed,0.0,single,ontario,35111.86,debt consolidation,27316.55,no,2025-07-06,approved,700+,50k-80k
+APP-30233,43.0,46290.47,721.0,student,0.0,single,ontario,33585.48,business,30989.36,no,2025-04-25,approved,700+,Below 50k
+APP-20310,,43694.34,704.0,unemployed,0.0,divorced,ontario,22149.94,business,20558.48,no,2025-03-21,approved,700+,Below 50k
+APP-20284,43.0,42126.9,686.0,unemployed,20.1,divorced,ontario,19408.02,vacation,38450.37,no,2025-09-02,denied,600-700,Below 50k
+APP-20483,57.0,59409.77,712.0,student,0.0,divorced,ontario,31179.2,auto loan,1725.73,no,2025-03-10,approved,700+,50k-80k
+APP-20093,54.0,42360.71,741.0,self-employed,28.9,divorced,ontario,17743.7,auto loan,24769.42,no,2025-07-01,approved,700+,Below 50k
+APP-20253,66.0,17701.46,834.0,employed,31.1,single,ontario,2918.93,auto loan,14426.96,no,2025-02-11,pending,700+,Below 50k
+APP-20033,68.0,41001.49,726.0,employed,8.6,married,ontario,16075.07,debt consolidation,23841.96,no,2025-09-18,approved,700+,Below 50k
+APP-20136,34.0,126676.19,692.0,student,14.5,married,ontario,7976.2,education,35792.65,no,2025-02-14,approved,600-700,
+APP-20023,65.0,41804.44,819.0,employed,11.6,married,ontario,7593.95,education,23613.83,no,2025-05-29,pending,700+,Below 50k
+APP-20063,20.0,42792.53,579.0,employed,8.2,married,ontario,38843.63,education,12974.89,no,2025-03-15,approved,Below 600,Below 50k
+APP-20495,47.0,49034.0,685.0,student,0.0,married,ontario,48205.77,auto loan,27580.7,no,2025-02-07,approved,600-700,Below 50k
+APP-20216,71.0,32731.42,830.0,retired,18.8,single,ontario,29989.08,auto loan,26639.78,no,2025-10-28,pending,700+,Below 50k
+APP-20418,34.0,85985.57,835.0,unemployed,5.5,,ontario,11360.72,home renovation,22453.81,no,2025-06-03,approved,700+,80k+
+APP-20430,60.0,55566.18,739.0,employed,23.6,divorced,ontario,34811.01,auto loan,35889.99,yes,2025-06-03,approved,700+,50k-80k
+APP-20258,54.0,32842.46,648.0,,23.4,divorced,ontario,13147.49,education,2971.14,no,2025-06-20,approved,600-700,Below 50k
+APP-20053,60.0,66158.0,622.0,student,0.0,widowed,ontario,40587.73,education,38593.85,yes,2025-08-18,approved,600-700,50k-80k
+APP-20419,55.0,46089.35,791.0,employed,2.7,single,ontario,8308.07,medical,16756.46,no,2025-07-09,denied,700+,Below 50k
+APP-20174,36.0,32497.5,645.0,employed,16.7,divorced,ontario,33396.46,auto loan,36597.62,no,2025-06-26,pending,600-700,Below 50k
+APP-20036,71.0,55871.59,638.0,,13.1,widowed,ontario,,auto loan,27190.74,no,2025-09-06,approved,600-700,50k-80k
+APP-20179,40.0,78954.8,615.0,employed,11.3,divorced,ontario,4157.31,home renovation,17953.25,no,,pending,600-700,50k-80k
+APP-20168,41.0,33860.18,726.0,unemployed,0.0,married,ontario,8272.78,wedding,5883.06,no,,approved,700+,Below 50k
+APP-20227,67.0,62213.65,661.0,student,3.1,divorced,ontario,48782.95,auto loan,28962.25,no,2025-01-16,approved,600-700,50k-80k
+APP-20121,71.0,25020.94,709.0,,19.4,single,ontario,15642.59,vacation,29831.56,no,2025-05-20,approved,700+,Below 50k
+APP-20276,74.0,45795.86,665.0,retired,11.5,single,ontario,7276.49,debt consolidation,26473.22,no,2025-03-05,pending,600-700,Below 50k
+APP-20045,67.0,50124.98,679.0,employed,1.7,single,ontario,49961.21,auto loan,15577.92,no,2025-06-10,approved,600-700,50k-80k
+APP-20301,37.0,51327.4,625.0,retired,12.2,divorced,ontario,27559.65,medical,32516.49,no,2025-03-31,approved,600-700,50k-80k
+APP-20325,32.0,40927.94,694.0,unemployed,0.0,divorced,ontario,3404.25,debt consolidation,24064.4,no,,approved,600-700,Below 50k
+APP-20077,19.0,117202.88,556.0,self-employed,34.9,married,ontario,27681.6,auto loan,15208.74,no,2025-09-09,approved,Below 600,
+APP-20209,39.0,52961.05,606.0,student,9.7,divorced,ontario,41868.51,business,28809.44,no,2025-06-06,pending,600-700,50k-80k
+APP-20369,29.0,48978.04,745.0,student,2.7,single,ontario,3177.35,debt consolidation,23091.51,no,2025-03-01,approved,700+,Below 50k
+APP-20213,56.0,50011.91,636.0,student,0.0,divorced,ontario,40872.08,education,26414.84,no,2025-09-13,pending,600-700,50k-80k
+APP-20268,26.0,56678.03,538.0,student,0.0,divorced,ontario,44769.45,debt consolidation,15908.08,no,2025-05-28,denied,Below 600,50k-80k
+APP-20312,41.0,35959.72,625.0,employed,14.2,married,ontario,28913.67,debt consolidation,18091.74,yes,2025-06-28,approved,600-700,Below 50k
+APP-20217,63.0,51433.78,838.0,retired,1.9,married,ontario,27152.35,medical,21613.98,no,2025-05-17,approved,700+,50k-80k
+APP-20444,68.0,79886.35,740.0,self-employed,17.9,widowed,ontario,29041.39,vacation,24468.32,no,2025-09-14,approved,700+,50k-80k
+APP-20010,54.0,73644.79,839.0,self-employed,5.0,single,ontario,43558.05,medical,17916.17,yes,2025-07-05,approved,700+,50k-80k
+APP-20412,33.0,56628.07,774.0,retired,25.7,divorced,ontario,18788.13,business,11693.3,yes,2025-02-13,approved,700+,50k-80k
+APP-20432,41.0,115767.76,709.0,employed,12.4,single,ontario,,vacation,8249.53,no,,approved,700+,
+APP-20286,37.0,35039.61,667.0,student,0.0,widowed,ontario,36459.98,home renovation,19236.1,yes,2025-09-02,pending,600-700,Below 50k
+APP-20296,61.0,69079.84,613.0,,26.5,married,ontario,6260.9,wedding,1846.33,no,2025-06-30,approved,600-700,50k-80k
+APP-20105,40.0,162167.35,805.0,student,0.0,single,ontario,45259.62,business,19966.78,no,2025-01-11,approved,700+,
+APP-20313,55.0,57875.86,604.0,self-employed,19.0,single,ontario,,vacation,1289.11,no,2025-07-14,approved,600-700,50k-80k
+APP-20443,51.0,109976.91,851.0,student,0.0,single,ontario,36045.11,auto loan,17676.48,no,2025-04-29,approved,700+,
+APP-20092,61.0,41464.45,563.0,employed,24.8,divorced,ontario,3674.3,home renovation,2520.43,no,2025-03-15,approved,Below 600,Below 50k
+APP-20183,25.0,,729.0,retired,3.0,single,ontario,43534.15,medical,16210.49,no,2025-07-13,pending,700+,
+APP-20316,59.0,99952.52,643.0,retired,22.1,married,ontario,4535.88,education,2919.84,no,2025-07-04,approved,600-700,80k+
+APP-20466,70.0,57421.27,619.0,self-employed,26.3,married,ontario,33041.14,home renovation,26254.19,no,2025-08-08,pending,600-700,50k-80k
+APP-20173,68.0,42180.89,761.0,retired,20.2,divorced,ontario,2728.11,home renovation,23679.47,no,2025-03-10,denied,700+,Below 50k
+APP-20233,52.0,,711.0,,9.7,single,ontario,2184.43,auto loan,26228.41,no,2025-09-19,pending,700+,
+APP-20480,43.0,107924.94,718.0,student,0.0,divorced,ontario,49071.92,medical,28945.49,no,2025-05-21,approved,700+,
+APP-20037,31.0,60438.13,620.0,unemployed,0.0,married,ontario,16214.23,education,21705.27,no,2025-04-17,approved,600-700,50k-80k
+APP-20157,57.0,102801.42,742.0,retired,34.7,single,ontario,31251.3,debt consolidation,36114.91,no,2025-09-15,approved,700+,
+APP-20003,30.0,87101.64,776.0,student,0.0,divorced,ontario,35007.55,home renovation,37181.13,no,2025-05-08,approved,700+,80k+
+APP-20243,63.0,54693.97,750.0,self-employed,26.4,divorced,ontario,38369.8,debt consolidation,37461.39,no,2025-03-22,denied,700+,50k-80k
+APP-20309,35.0,72999.01,683.0,retired,6.5,married,ontario,42241.53,auto loan,34942.5,no,2025-02-16,approved,600-700,50k-80k
+APP-20290,38.0,57529.15,709.0,self-employed,21.2,widowed,ontario,8680.79,vacation,34267.55,no,2025-01-31,denied,700+,50k-80k
+APP-20049,67.0,118575.47,705.0,employed,22.6,single,ontario,6552.96,debt consolidation,7428.21,yes,2025-08-09,pending,700+,
+APP-20415,29.0,33839.17,601.0,unemployed,16.3,widowed,ontario,37178.95,business,10662.81,no,2025-09-08,denied,600-700,Below 50k
+APP-20422,73.0,53171.09,860.0,self-employed,18.4,widowed,ontario,49934.44,home renovation,21225.42,yes,2025-02-20,pending,700+,50k-80k
+APP-20142,47.0,57499.15,650.0,self-employed,31.0,divorced,ontario,1636.79,vacation,23867.3,no,2025-04-23,denied,600-700,50k-80k
+APP-20224,29.0,53229.83,774.0,self-employed,32.8,single,ontario,5940.6,auto loan,2391.04,yes,2025-07-11,pending,700+,50k-80k
+APP-20353,73.0,38983.43,577.0,retired,9.1,divorced,ontario,39572.68,auto loan,32226.9,no,2025-07-22,pending,Below 600,Below 50k
+APP-20184,28.0,51375.74,567.0,student,33.6,married,ontario,40147.9,education,33392.14,no,2025-03-14,pending,Below 600,50k-80k
+APP-20332,29.0,45941.11,641.0,unemployed,0.0,divorced,ontario,29692.27,vacation,13560.46,no,2025-04-18,pending,600-700,Below 50k
+APP-20453,71.0,49373.37,690.0,self-employed,31.6,single,ontario,31094.02,auto loan,5084.32,no,2025-02-08,approved,600-700,Below 50k
+APP-20434,65.0,65226.89,735.0,retired,16.2,widowed,ontario,6798.91,auto loan,26043.06,no,2025-06-22,approved,700+,50k-80k
+APP-20161,53.0,64923.89,703.0,self-employed,20.9,married,ontario,35944.42,debt consolidation,13723.37,no,2025-05-09,approved,700+,50k-80k
+APP-20337,29.0,71190.13,696.0,student,1.9,divorced,ontario,41436.61,education,11907.55,no,2025-06-07,approved,600-700,50k-80k
+APP-20401,62.0,67075.97,692.0,student,0.0,widowed,ontario,29642.74,education,20392.55,no,2025-03-26,approved,600-700,50k-80k
+APP-20220,54.0,54598.71,621.0,unemployed,16.1,widowed,ontario,35174.2,business,5254.71,no,2025-09-30,approved,600-700,50k-80k
+APP-20100,55.0,58119.83,585.0,unemployed,0.0,widowed,ontario,25950.57,medical,15519.58,no,2025-03-25,approved,Below 600,50k-80k
+APP-20381,42.0,63174.01,720.0,retired,32.6,married,ontario,38044.37,home renovation,15818.1,no,2025-03-12,approved,700+,50k-80k
+APP-20236,56.0,40379.88,567.0,,11.9,divorced,ontario,8053.44,debt consolidation,23367.66,no,2025-04-18,approved,Below 600,Below 50k
+APP-20118,57.0,87070.21,700.0,employed,16.8,single,ontario,12011.21,business,39355.84,no,2025-05-24,approved,600-700,80k+
+APP-20342,64.0,69779.76,,retired,13.9,divorced,ontario,11357.5,medical,30042.75,no,2025-01-23,approved,,50k-80k
+APP-20002,44.0,50878.95,656.0,employed,23.8,single,ontario,25494.24,education,32149.56,no,2025-06-07,approved,600-700,50k-80k
+APP-20114,20.0,74703.52,569.0,employed,0.1,single,ontario,45633.67,education,32699.38,no,2025-04-16,pending,Below 600,50k-80k
+APP-20469,37.0,70073.71,739.0,employed,31.2,single,ontario,7161.67,vacation,30122.34,yes,2025-05-13,approved,700+,50k-80k
+APP-20254,60.0,30689.53,715.0,employed,23.7,single,ontario,48271.6,vacation,14235.92,yes,2025-03-12,approved,700+,Below 50k
+APP-20450,64.0,42764.97,746.0,retired,10.4,married,ontario,27164.86,education,2569.69,no,2025-05-09,approved,700+,Below 50k
+APP-20185,63.0,40456.79,670.0,employed,19.0,single,ontario,9086.02,vacation,34811.8,no,2025-03-04,approved,600-700,Below 50k
+APP-20166,38.0,67012.6,667.0,retired,27.2,married,ontario,34867.36,wedding,32769.81,no,2025-01-04,approved,600-700,50k-80k
+APP-20484,32.0,30363.46,634.0,retired,8.0,,ontario,5335.53,debt consolidation,31959.48,no,2025-04-21,pending,600-700,Below 50k
+APP-20373,64.0,146697.59,702.0,employed,19.5,single,ontario,9074.08,auto loan,27907.38,no,2025-09-12,approved,700+,
+APP-20275,70.0,,721.0,self-employed,26.9,divorced,ontario,27084.81,home renovation,39800.03,yes,2025-10-23,approved,700+,
+APP-20193,31.0,27310.86,714.0,self-employed,29.3,divorced,ontario,22621.36,home renovation,19343.48,no,2025-03-09,approved,700+,Below 50k
+APP-20001,66.0,40617.01,593.0,retired,15.9,single,ontario,48932.92,home renovation,12320.51,no,2025-08-06,approved,Below 600,Below 50k
+APP-20055,27.0,,666.0,employed,15.7,single,ontario,14518.34,business,37155.0,no,2025-07-28,approved,600-700,
+APP-20376,54.0,42279.45,759.0,employed,34.7,single,ontario,32637.2,auto loan,28682.01,no,2025-10-03,pending,700+,Below 50k
+APP-20029,63.0,48414.61,557.0,,17.6,divorced,ontario,14539.54,education,36904.13,no,,approved,Below 600,Below 50k
+APP-20207,50.0,44290.48,700.0,employed,6.8,divorced,ontario,31459.43,vacation,376.55,no,2025-05-13,pending,600-700,Below 50k
+APP-20384,43.0,49553.82,657.0,,9.9,single,ontario,3389.05,medical,26353.46,no,2025-09-18,pending,600-700,Below 50k
+APP-20499,35.0,71679.73,780.0,employed,10.8,divorced,ontario,8313.33,auto loan,32316.97,no,2025-09-29,pending,700+,50k-80k
+APP-20050,19.0,44924.42,600.0,unemployed,0.0,widowed,ontario,47684.82,education,26297.06,no,2025-07-28,denied,Below 600,Below 50k
+APP-20351,73.0,,637.0,unemployed,0.0,married,ontario,18935.43,auto loan,10441.84,no,2025-09-20,pending,600-700,
+APP-20021,71.0,59138.73,788.0,self-employed,1.2,single,ontario,9071.12,debt consolidation,11261.35,no,2025-03-18,pending,700+,50k-80k
+APP-20294,33.0,57604.9,647.0,employed,17.0,single,ontario,42337.69,vacation,9483.16,no,2025-08-11,approved,600-700,50k-80k
+APP-20177,,48240.68,716.0,,30.9,single,ontario,10146.63,auto loan,13605.18,no,2025-01-13,approved,700+,Below 50k
+APP-20336,47.0,49369.41,637.0,retired,2.4,widowed,ontario,3144.15,auto loan,18603.95,no,2025-08-16,approved,600-700,Below 50k
+APP-20380,21.0,69850.62,609.0,employed,24.7,single,ontario,27356.01,business,23966.88,no,2025-07-18,approved,600-700,50k-80k
+APP-20034,52.0,102732.57,592.0,unemployed,0.0,single,ontario,,vacation,30089.45,no,2025-06-23,denied,Below 600,
+APP-20172,29.0,38077.76,587.0,self-employed,13.8,married,ontario,10380.14,medical,6259.29,no,2025-06-08,approved,Below 600,Below 50k
+APP-20319,48.0,30433.15,609.0,unemployed,0.0,single,ontario,42616.07,home renovation,18431.73,no,2025-09-19,pending,600-700,Below 50k
+APP-20107,40.0,33774.65,766.0,employed,29.6,single,ontario,12914.86,business,36465.21,no,2025-09-17,approved,700+,Below 50k
+APP-20414,56.0,94910.35,651.0,unemployed,26.6,single,ontario,15145.97,auto loan,38902.89,no,2025-05-23,pending,600-700,80k+
+APP-20098,44.0,73588.18,624.0,self-employed,0.4,single,ontario,28434.46,debt consolidation,25195.32,no,2025-08-19,approved,600-700,50k-80k
+APP-20111,28.0,107061.2,638.0,employed,3.6,divorced,ontario,30809.3,vacation,20347.57,no,2025-06-21,approved,600-700,
+APP-20361,46.0,39020.22,741.0,retired,28.4,single,ontario,12287.01,vacation,9.78,no,2025-08-04,pending,700+,Below 50k
+APP-20070,69.0,46685.75,693.0,,32.8,widowed,ontario,26766.74,wedding,4712.94,no,2025-04-29,denied,600-700,Below 50k
+APP-20347,49.0,26160.24,716.0,student,0.0,single,ontario,29478.01,home renovation,9475.67,yes,2025-02-21,approved,700+,Below 50k
+APP-20436,31.0,,597.0,unemployed,0.0,divorced,ontario,33007.0,vacation,31407.29,no,2025-08-18,approved,Below 600,
+APP-20130,41.0,,639.0,student,0.0,single,ontario,23447.79,business,37483.79,no,2025-10-28,approved,600-700,
+APP-20317,32.0,50109.2,720.0,employed,6.5,single,ontario,18802.37,business,18388.53,yes,2025-06-24,pending,700+,50k-80k
+APP-20448,55.0,55768.0,719.0,self-employed,15.2,single,ontario,16794.2,debt consolidation,7758.83,no,2025-05-11,approved,700+,50k-80k
+APP-20259,49.0,55018.07,840.0,unemployed,0.0,married,ontario,39729.77,auto loan,17424.01,no,2025-07-09,approved,700+,50k-80k
+APP-20323,45.0,62748.77,702.0,self-employed,27.6,widowed,ontario,4608.22,debt consolidation,2717.85,no,2025-01-02,approved,700+,50k-80k
+APP-20151,67.0,72374.03,683.0,employed,12.2,divorced,ontario,27691.88,business,29981.34,no,2025-05-10,approved,600-700,50k-80k
+APP-20475,70.0,72045.23,618.0,self-employed,6.1,single,ontario,10792.22,auto loan,29389.8,no,2025-07-26,approved,600-700,50k-80k
+APP-20338,39.0,42907.13,722.0,employed,7.9,single,ontario,9294.11,auto loan,37680.4,no,2025-04-25,pending,700+,Below 50k
+APP-20027,68.0,160425.79,810.0,self-employed,25.8,single,ontario,16535.15,auto loan,6408.1,no,,approved,700+,
+APP-20399,19.0,31677.55,814.0,retired,9.1,single,ontario,,education,20363.67,no,2025-06-16,approved,700+,Below 50k
+APP-20424,43.0,83847.21,566.0,employed,0.4,married,ontario,29498.62,medical,19933.58,no,2025-05-11,denied,Below 600,80k+
+APP-20094,27.0,47271.35,644.0,self-employed,17.8,married,ontario,40241.54,medical,20579.54,no,2025-07-24,approved,600-700,Below 50k
+APP-20429,25.0,79739.01,676.0,employed,18.8,single,ontario,5509.43,vacation,30324.41,yes,2025-03-06,approved,600-700,50k-80k
+APP-20149,40.0,53393.82,673.0,employed,16.9,divorced,ontario,28006.84,wedding,26718.65,no,2025-09-08,pending,600-700,50k-80k
+APP-20481,60.0,67714.17,736.0,self-employed,26.3,single,ontario,31984.01,debt consolidation,21674.19,yes,2025-09-07,approved,700+,50k-80k
+APP-20423,27.0,52291.61,697.0,retired,3.1,widowed,ontario,42927.32,education,31293.62,no,2025-10-21,approved,600-700,50k-80k
+APP-20120,19.0,37037.2,689.0,retired,18.9,single,ontario,6980.75,business,11285.87,no,2025-07-06,pending,600-700,Below 50k
+APP-20406,25.0,42206.16,694.0,self-employed,28.0,married,ontario,25979.92,education,12877.28,no,2025-10-22,pending,600-700,Below 50k
+APP-20139,69.0,76294.14,731.0,student,0.0,married,ontario,45093.39,vacation,34619.81,no,2025-09-19,denied,700+,50k-80k
+APP-20170,52.0,25200.24,588.0,unemployed,10.9,divorced,ontario,11160.6,wedding,17872.56,no,2025-06-21,approved,Below 600,Below 50k
+APP-20364,33.0,72741.13,707.0,student,11.3,single,ontario,22310.99,medical,24418.94,yes,2025-08-18,approved,700+,50k-80k
+APP-20203,59.0,72545.87,684.0,self-employed,23.7,married,ontario,2713.68,business,17191.31,no,2025-01-08,denied,600-700,50k-80k
+APP-20148,73.0,66529.11,630.0,unemployed,0.0,single,ontario,7244.07,home renovation,25078.29,no,2025-02-27,pending,600-700,50k-80k
+APP-20278,43.0,37638.04,694.0,retired,14.3,single,ontario,47105.9,auto loan,24854.29,no,2025-10-15,approved,600-700,Below 50k
+APP-20257,26.0,28457.66,736.0,employed,5.2,married,ontario,37545.0,vacation,19231.71,yes,2025-04-30,approved,700+,Below 50k
+APP-20457,73.0,89167.13,752.0,unemployed,0.0,single,ontario,26008.72,business,18834.9,no,2025-07-08,approved,700+,80k+
+APP-20441,21.0,65574.39,585.0,retired,9.8,married,ontario,4362.33,auto loan,6209.86,no,2025-03-17,approved,Below 600,50k-80k
+APP-20132,29.0,52292.77,580.0,,15.2,married,ontario,20678.44,home renovation,9595.04,yes,,pending,Below 600,50k-80k
+APP-20250,66.0,40302.7,599.0,,20.3,single,ontario,44749.12,auto loan,4904.67,no,2025-04-09,approved,Below 600,Below 50k
+APP-20153,68.0,77943.02,616.0,,4.1,divorced,ontario,20084.53,auto loan,25021.2,no,2025-08-04,approved,600-700,50k-80k
+APP-20363,36.0,52998.45,624.0,self-employed,33.8,single,ontario,40832.83,wedding,34130.29,no,2025-01-16,denied,600-700,50k-80k
